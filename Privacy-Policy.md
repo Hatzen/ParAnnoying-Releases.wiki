@@ -1,0 +1,3 @@
+We the founders of ParAnnoying Messenger do not store any private data. The only data we use, which might be connected to your private datay is anything that is related to google. This is only the case when you use the google api for sending and receiving messages with your online device.  
+But we dont store any personal data realted to you in any way.  
+This is ok with the eu privacy police (EU) 2016/679 (https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=celex%3A32016R0679&tid=311243875)
